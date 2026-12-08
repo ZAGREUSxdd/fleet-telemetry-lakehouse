@@ -1,0 +1,2 @@
+data_source spark_lakehouse:
+  type: spark_df

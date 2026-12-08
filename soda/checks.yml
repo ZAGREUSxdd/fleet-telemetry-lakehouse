@@ -1,0 +1,9 @@
+checks for silver_telemetry:
+  - row_count > 0
+  - missing_count(event_id) = 0
+  - missing_count(vehicle_id) = 0
+  - duplicate_count(event_id) = 0
+  - min(speed_kmh) >= 0
+  - max(speed_kmh) <= 180
+  - min(fuel_level_pct) >= 0
+  - max(fuel_level_pct) <= 100
